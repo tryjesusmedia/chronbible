@@ -1,73 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://chronbible.com/</loc>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/bible-in-chronological-order/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/what-is-a-chronological-bible/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/why-read-the-bible-chronologically/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/chronological-order-of-the-bible/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/bible-books-in-chronological-order/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/how-to-read-the-entire-bible/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/biblia-en-orden-cronologico/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/que-es-una-biblia-cronologica/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/por-que-leer-la-biblia-cronologicamente/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/orden-cronologico-de-la-biblia/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/libros-de-la-biblia-en-orden-cronologico/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://chronbible.com/es/como-leer-toda-la-biblia/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+<url><loc>https://chronbible.com/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/"/><priority>1.0</priority></url>
+<url><loc>https://chronbible.com/es/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/"/><priority>1.0</priority></url>
+<url><loc>https://chronbible.com/bible-in-chronological-order/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/bible-in-chronological-order/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/biblia-en-orden-cronologico/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/bible-in-chronological-order/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/biblia-en-orden-cronologico/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/bible-in-chronological-order/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/biblia-en-orden-cronologico/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/bible-in-chronological-order/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/what-is-a-chronological-bible/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/what-is-a-chronological-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/que-es-una-biblia-cronologica/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/what-is-a-chronological-bible/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/que-es-una-biblia-cronologica/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/what-is-a-chronological-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/que-es-una-biblia-cronologica/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/what-is-a-chronological-bible/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/why-read-the-bible-chronologically/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/why-read-the-bible-chronologically/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/por-que-leer-la-biblia-cronologicamente/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/why-read-the-bible-chronologically/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/por-que-leer-la-biblia-cronologicamente/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/why-read-the-bible-chronologically/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/por-que-leer-la-biblia-cronologicamente/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/why-read-the-bible-chronologically/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/chronological-order-of-the-bible/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/chronological-order-of-the-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/orden-cronologico-de-la-biblia/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/chronological-order-of-the-bible/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/orden-cronologico-de-la-biblia/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/chronological-order-of-the-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/orden-cronologico-de-la-biblia/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/chronological-order-of-the-bible/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/bible-books-in-chronological-order/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/bible-books-in-chronological-order/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/libros-de-la-biblia-en-orden-cronologico/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/bible-books-in-chronological-order/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/libros-de-la-biblia-en-orden-cronologico/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/bible-books-in-chronological-order/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/libros-de-la-biblia-en-orden-cronologico/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/bible-books-in-chronological-order/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/how-to-read-the-entire-bible/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/how-to-read-the-entire-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/como-leer-toda-la-biblia/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/how-to-read-the-entire-bible/"/><priority>0.7</priority></url>
+<url><loc>https://chronbible.com/es/como-leer-toda-la-biblia/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chronbible.com/how-to-read-the-entire-bible/"/><xhtml:link rel="alternate" hreflang="es" href="https://chronbible.com/es/como-leer-toda-la-biblia/"/><xhtml:link rel="alternate" hreflang="x-default" href="https://chronbible.com/how-to-read-the-entire-bible/"/><priority>0.7</priority></url>
 </urlset>
