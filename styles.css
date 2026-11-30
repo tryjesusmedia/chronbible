@@ -317,3 +317,5 @@ details[open] .faq-plus::after{transform:rotate(0)}
   .site-header .brand-mark{width:32px;height:32px}
   .site-header .brand-wordmark{width:126px}
 }
+
+.hero-seo-heading{display:block;margin:18px 0 0;color:var(--ivory);font:700 clamp(32px,4vw,49px)/1.08 var(--heading);letter-spacing:-.02em;max-width:680px}
