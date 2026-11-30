@@ -42,6 +42,22 @@
 
   }
 
+  // Route every signup CTA through one controlled scroll. Centering the form
+  // avoids snapping the entire hero past the viewport on mobile, while keeping
+  // the hero content and wordmark in the normal document flow.
+  document.querySelectorAll('a[href="#signup"]').forEach((link) => {
+    link.addEventListener('click', (event) => {
+      const target = document.getElementById('signup');
+      if (!target) return;
+      event.preventDefault();
+      closeMenu();
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      if (window.history && window.history.replaceState) {
+        window.history.replaceState(null, '', '#signup');
+      }
+    });
+  });
+
   const year = document.getElementById('year');
   if (year) year.textContent = String(new Date().getFullYear());
 
